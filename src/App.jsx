@@ -1,17 +1,16 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
-import Todo from './Todo.jsx'
-function App() {
-  const [count, setCount] = useState(0)
+import Counter from "./Counter.jsx";
+import Login from "./Login.jsx";
+import Fetch from "./Fetch.jsx";
+import Axios from "./Axios.jsx";
+import MyCards from "./MyCards.jsx";
 
+
+function App() {
   return (
-    <>
-      <Todo />
-    </>
+    <div style={{backgroundColor:"darkgrey"}}>
+      <Axios />
+    </div>
   );
 }
 
-export default App
+export default App;
