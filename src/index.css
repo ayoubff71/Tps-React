@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+}
+body{
+    background-color: rgb(102, 102, 102);
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aqua;
+    height: 50px;
+}
+
+.todo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.todo h3{
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: white;
+}
+.todo input{
+    width: 500px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.todo button{
+    width: 100px;
+    padding: 10px;
+    background: none;
+    background-color: rgb(61, 161, 242);
+    color: white;
+    font-size: 15px;
+    border-radius: 10px;
+    border: none;
+    transition: ease 0.4 all;
+    cursor: pointer;
+}
+
+.todo button:hover{
+    background-color: rgb(4, 86, 153);
+}
