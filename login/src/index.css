@@ -1,0 +1,39 @@
+.login-page{
+  width: 400px;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid black;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px hsla(0, 0%, 0%, 0.1);
+}
+h1{
+  text-align: center;
+  color: rgb(0, 68, 145);
+  text-decoration: underline;
+}
+
+input[type="text"] , input[type="password"]{
+  width: 350px;
+  height: 30px;
+  margin: 10px;
+  border: 3px solid black;
+  border-radius: 7px;
+  border-right: green 2px solid;
+}
+
+/* button{
+  width: 140px;
+  height: 40px;
+  margin-top: 10px;
+  border-radius: 5px;
+  background-color: rgb(6, 206, 206);
+  font-size: 20px;
+  color: white;
+  transition: ease all 0.4;
+  cursor: pointer;
+} */
+
